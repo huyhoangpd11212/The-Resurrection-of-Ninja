@@ -1,0 +1,35 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Mm]emoryCaptures/
+UserSettings/
+[.]plastic/
+[Aa]ssets/AssetStoreTools*
+
+# IDE and project files
+.vs/
+.idea/
+*.suo
+*.user
+*.userprefs
+*.csproj.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Packages and archives
+*.unitypackage
+*.apk
+*.aab
